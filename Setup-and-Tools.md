@@ -6,7 +6,7 @@
 
 # Install Gradle (via GVM)
 
-* **GVM** (_the Groovy enVironment Manager_)
+* **GVM** (_the Groovy enVironment Manager_)  (If you don't have it installed yet)
     
     * Simply open a new terminal and enter: <br/><code>$ curl -s get.gvmtool.net | bash</code>
 
@@ -14,7 +14,7 @@
 
     * Open a new terminal or type the command: <br/><code>$ source "$HOME/.gvm/bin/gvm-init.sh"</code>
 
-* **Gradle**
+* **Gradle** (If you don't have it installed yet)
 
     * After GVM installation type this command: <br/><code>$ gvm install gradle</code>
 
@@ -22,19 +22,27 @@
 
 # Install [GIT](http://git-scm.com/), [GITK](https://git-scm.com/docs/gitk) and [GIT FLOW](http://danielkummer.github.io/git-flow-cheatsheet/)
 
-* **GIT**
+* **GIT** (If you don't have it installed yet)
     * Open terminal and type command: <br/><code>$ sudo apt-get install git</code>
 
-* **GITK**
+* **GITK** (If you don't have it installed yet)
     * Open terminal and type command: <br/><code>$ sudo apt-get install gitk</code>
 
-* **GIT FLOW**
+* **GIT FLOW** (If you don't have it installed yet)
     * Open terminal and type command: <br><code>$ sudo apt-get install git-flow</code>
 
 # Install Databases [PostgreSQL](http://www.postgresql.org/) and [MySQL](https://www.mysql.com/)
 
-* **PostgreSQL**
+* **PostgreSQL** (If you don't have it installed yet)
     * Open terminal and type command: <br><code>$ sudo apt-get install postgresql</code>
 
-* **MySQL**
+* **MySQL** (If you don't have it installed yet)
     * Open terminal and type command: <br><code>$ sudo apt-get install mysql-server</code>
+
+# Install IDE's
+
+* **[Intellij IDEA](https://www.jetbrains.com/idea/)** (If you don't have it installed yet)
+    * Download Intellij IDEA [here](https://www.jetbrains.com/idea/download/). Download the community edition and install this into your machine
+
+* **[Eclipse IDE](https://eclipse.org/)** (If you don't have it installed yet)
+    * Download Eclipse [here](https://www.eclipse.org/downloads/). Download and Install this into your machine
