@@ -1,1 +1,1 @@
-Something
+# Welcome to Learning Session Wiki
