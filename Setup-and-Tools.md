@@ -36,5 +36,5 @@
 * **PostgreSQL**
     * Open terminal and type command: <br><code>$ sudo apt-get install postgresql</code>
 
-* **PostgreSQL** mysql-server
+* **MySQL**
     * Open terminal and type command: <br><code>$ sudo apt-get install mysql-server</code>
