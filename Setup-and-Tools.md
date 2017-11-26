@@ -4,19 +4,31 @@
 
 * (**LINUX**) Install Oracle Java 7 in Ubuntu or Linux Mint via PPA [here](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html). Just follow the instructions.
 
-# Install Gradle (via GVM)
+# Install Grails, Gradle, Groovy (via SDKMan)
 
-* **GVM** (_the Groovy enVironment Manager_)  (If you don't have it installed yet)
+* **SDKMan** (_The Software Development Kit Manager_)  (If you don't have it installed yet)
     
-    * Simply open a new terminal and enter: <br/><code>$ curl -s get.gvmtool.net | bash</code>
+    * Simply open a new terminal and enter: <br/><code>$ curl -s "https://get.sdkman.io" | bash</code>
 
-        Follow the instructions on-screen to complete installation.
+        Follow the instructions on-screen to complete the installation.
 
-    * Open a new terminal or type the command: <br/><code>$ source "$HOME/.gvm/bin/gvm-init.sh"</code>
+    * Open a new terminal or type the command: <br/><code>$ source "$HOME/.sdkman/bin/sdkman-init.sh"</code>
+
+* **Grails** (If you don't have it installed yet)
+
+    * After SDKMan installation type this command: <br/><code>$ sdk install grails</code>
+
+        Automatically install the latest version and set to default.
 
 * **Gradle** (If you don't have it installed yet)
 
-    * After GVM installation type this command: <br/><code>$ gvm install gradle</code>
+    * After SDKMan installation type this command: <br/><code>$ sdk install gradle</code>
+
+        Automatically install the latest version and set to default.
+
+* **Groovy** (If you don't have it installed yet)
+
+    * After SDKMan installation type this command: <br/><code>$ sdk install groovy</code>
 
         Automatically install the latest version and set to default.
 
